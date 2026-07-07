@@ -102,23 +102,23 @@
 
 ## 📈 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=DhanushK7&show_icons=true&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api?username=ThanushK7&show_icons=true&theme=tokyonight)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=DhanushK7&theme=tokyonight)
+![](https://github-readme-streak-stats.herokuapp.com/?user=ThanushK7&theme=tokyonight)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DhanushK7&layout=compact&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ThanushK7&layout=compact&theme=tokyonight)
 
 ---
 
 ## 📊 GitHub Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=DhanushK7&theme=react-dark)
+![](https://github-readme-activity-graph.vercel.app/graph?username=ThanushK7&theme=react-dark)
 
 ---
 
 ## 👀 Profile Visitors
 
-![](https://komarev.com/ghpvc/?username=DhanushK7&label=Profile%20Views&color=0e75b6&style=flat)
+![](https://komarev.com/ghpvc/?username=ThanushK7&label=Profile%20Views&color=0e75b6&style=flat)
 
 ---
 
