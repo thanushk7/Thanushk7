@@ -1,20 +1,22 @@
 # Hi 👋, I'm THANUSH K
 
-### Mechanical Engineering Graduate | Python Full Stack Developer | Aspiring Data Analyst
+### Machine Learning Engineer | Computer Vision | Generative AI (LLMs/RAG) | Python Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=700&lines=Python+Full+Stack+Developer;Aspiring+Data+Analyst;Flask+Developer;Python+%7C+SQL+%7C+Power+BI;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=900&lines=Machine+Learning+Engineer;Computer+Vision+Developer;Generative+AI+(LLMs+%26+RAG);Python+Developer;YOLOv8+%7C+OpenCV+%7C+TensorFlow;Always+Building+AI+Projects" />
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Mechanical Engineering Graduate
-- 💻 Python Full Stack Developer
-- 📊 Aspiring Data Analyst
-- 🌱 Currently learning Django and REST APIs
-- 🚀 Passionate about building real-world web applications
-- 🎯 Goal: To become a Python Full Stack Developer in a top MNC
-- ⚡ I enjoy learning new technologies and building projects.
+- 🤖 Machine Learning Engineer passionate about solving real-world problems
+- 👁️ Experienced in Computer Vision using YOLOv8 and OpenCV
+- 🧠 Building Generative AI applications with LangChain, FAISS & Google Gemini
+- 📊 Skilled in SQL, Power BI, Pandas, and Data Analytics
+- 🌱 Currently learning Django, Advanced Deep Learning, and MLOps
+- 🚀 Passionate about AI, Automation, and Intelligent Web Applications
+- 🎯 Goal: To become a Machine Learning / AI Engineer in a top product-based company
+- ⚡ I enjoy learning new technologies and building AI-powered applications.
 
 ---
 
@@ -26,8 +28,12 @@
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/ThanushK7">
+<a href="https://linkedin.com/in/thanushk7">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:kthanush02@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
@@ -36,67 +42,118 @@
 
 ## 🚀 Tech Stack
 
-### Languages
+### 🤖 Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8-111827?style=for-the-badge"/>
 </p>
 
-### Frameworks
+### 🧠 Generative AI
 
 <p>
-<img src="https://skillicons.dev/icons?i=flask,django"/>
+<img src="https://img.shields.io/badge/LangChain-0FA958?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google"/>
+<img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge"/>
 </p>
 
-### Data Analytics
+### 🌐 Web Development
 
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=flask,html,css,js,react,mysql"/>
+</p>
+
+### 📊 Data Analytics
+
+<p>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
 </p>
 
-### Tools
+### 🛠 Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman"/>
 </p>
 
 ---
 
 ## 📌 Featured Projects
 
-### 🎓 Student Management System
+### 🤖 AI-Powered RAG PDF Chatbot
 
-- Python
-- Flask
-- MySQL
-- HTML
-- CSS
-- JavaScript
+**Python • LangChain • Google Gemini • FAISS • Streamlit**
 
-✔ CRUD Operations
+✔ Multi-PDF Question Answering
 
-✔ Authentication
+✔ Semantic Search
 
-✔ Database Integration
+✔ Context-Aware Responses
+
+✔ Source Citations
 
 ---
 
-### 💼 Employee Management System
+### 🔍 Steel Surface Defect Detection
 
-- Python
-- Flask
-- MySQL
-- HTML
-- CSS
-- JavaScript
+**Python • YOLOv8 • OpenCV • Flask**
 
-✔ Employee Records
+✔ Real-Time Object Detection
 
-✔ Search & Filter
+✔ Image, Video & Webcam Detection
 
-✔ Dashboard
+✔ Six Steel Defect Classification
+
+✔ Flask Deployment
+
+---
+
+### 😊 Face Recognition Attendance System
+
+**Python • TensorFlow • OpenCV • Flask**
+
+✔ Face Recognition
+
+✔ Automatic Attendance Logging
+
+✔ Real-Time Webcam Detection
+
+✔ CSV Attendance Reports
+
+---
+
+### 📚 Library Management System
+
+**Python • Flask • MySQL**
+
+✔ CRUD Operations
+
+✔ REST APIs
+
+✔ Database Integration
+
+✔ Responsive Web Application
+
+---
+
+### 📊 HR Workforce Analytics
+
+**Python • SQL • Power BI**
+
+✔ Data Cleaning
+
+✔ Employee Attrition Analysis
+
+✔ KPI Dashboard
+
+✔ Business Insights
 
 ---
 
@@ -124,4 +181,4 @@
 
 ## 💡 Quote
 
-> "Code. Learn. Build. Grow."
+> **"Build intelligent solutions. Learn continuously. Make an impact with AI."**
